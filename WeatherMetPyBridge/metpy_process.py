@@ -31,11 +31,11 @@ sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding="utf-8")
 
 import json
 import warnings
-from datetime import datetime, timezone
-from typing import Optional
+from   datetime import datetime, timezone
+from   typing import Optional
 
 import metpy.calc as mpcalc
-from metpy.units import units
+from   metpy.units import units
 
 
 # -- Helpers -------------------------------------------------------------------
